@@ -1,0 +1,21 @@
+{
+  "name": "excel-to-pdf",
+  "version": "1.0.0",
+  "description": "Chuyển đổi file Excel sang PDF",
+  "main": "index.js",
+  "bin": {
+    "excel-to-pdf": "./index.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build-win": "pkg . --targets node18-win-x64 --output excel-to-pdf.exe"
+  },
+  "keywords": ["excel", "pdf", "libreoffice"],
+  "author": "Pham Dai Nghia",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "fs-extra": "^11.3.2",
+    "libreoffice-convert": "^1.7.0"
+  }
+}
